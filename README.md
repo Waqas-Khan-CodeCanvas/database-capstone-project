@@ -101,7 +101,7 @@ Interactive Dashboard – Key metrics for management
 
 Tableau workbook files are included in TableauWorkbooks/. Screenshots of dashboards are in images/. -->
 
-## How to Run
+<!-- ## How to Run 
 
  #### Install Python dependencies:
 ```
@@ -110,7 +110,7 @@ pip install mysql-connector-python jupyter
 
 Start **MySQL** Server and import `LittleLemonDB.sql`.
 
-Open `main.ipynb` and run Python scripts to interact with the database.
+Open `main.ipynb` and run Python scripts to interact with the database. -->
 
 
  <h3 align="center">Thank you!</h3>
